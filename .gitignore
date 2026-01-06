@@ -1,0 +1,22 @@
+# Foundry
+out/
+cache/
+
+# Env
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Local backups
+*.bak
+*.broken
